@@ -56,10 +56,7 @@ auto map_key = [](sf::Keyboard::Key key) -> std::optional<uint8_t> {
 };
 
 int main(int argc, char *argv[]) {
-    sf::RenderWindow window(sf::VideoMode({1024, 512}), "CHIP-8 Emulator",
-                            sf::Style::Titlebar | sf::Style::Close);
-
-    window.setFramerateLimit(60);
+    sf::RenderWindow window(sf::VideoMode({1024, 512}), "CHIP-8 Emulator", sf::Style::Close);
 
     std::string rom_path = "roms/IBM_Logo.ch8";
 
